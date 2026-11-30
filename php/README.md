@@ -1,6 +1,6 @@
 # Ovulation Calculator API - PHP Package
 
-Ovulation Calculator estimates ovulation dates, fertile windows, and provides detailed cycle phase information based on menstrual cycle data.
+Ovulation Calculator estimates ovulation dates, fertile windows, and provides detailed cycle phase information based on menstrual cycle data. Automated estimate; not medical advice.
 
 ## Installation
 
