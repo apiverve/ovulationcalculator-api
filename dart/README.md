@@ -1,6 +1,6 @@
 # Ovulation Calculator API - Dart/Flutter Client
 
-Ovulation Calculator estimates ovulation dates, fertile windows, and provides detailed cycle phase information based on menstrual cycle data.
+Ovulation Calculator estimates ovulation dates, fertile windows, and provides detailed cycle phase information based on menstrual cycle data. Automated estimate; not medical advice.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_ovulationcalculator.svg)](https://pub.dev/packages/apiverve_ovulationcalculator)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_ovulationcalculator: ^1.2.6
+  apiverve_ovulationcalculator: ^1.2.7
 ```
 
 Then run:

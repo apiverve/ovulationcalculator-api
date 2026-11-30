@@ -267,7 +267,7 @@ class OvulationcalculatorDataCurrentStatus {
 
 class OvulationcalculatorRequest {
   String lastPeriod;
-  int? cycleLength;
+  double? cycleLength;
 
   OvulationcalculatorRequest({
     required this.lastPeriod,

@@ -49,8 +49,8 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/ovulationcalculator?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [lastPeriod] (required) - First day of last menstrual period (YYYY-MM-DD) [format: date]
-/// * [cycleLength] - Average menstrual cycle length in days [min: 21, max: 35]
+/// * [lastPeriod] (required) - First day of last menstrual period (YYYY-MM-DD; DD.MM.YYYY and MM/DD/YYYY also work) [format: date]
+/// * [cycleLength] - Average menstrual cycle length in days (18-60; decimals such as 29.5 are rounded to the nearest whole day) [min: 18, max: 60]
 class OvulationcalculatorClient {
   final String apiKey;
   final String baseUrl;
@@ -59,7 +59,7 @@ class OvulationcalculatorClient {
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
     'last_period': ValidationRule(type: 'string', required: true, format: 'date'),
-    'cycle_length': ValidationRule(type: 'integer', required: false, min: 21, max: 35),
+    'cycle_length': ValidationRule(type: 'number', required: false, min: 18, max: 60),
   };
 
   OvulationcalculatorClient(this.apiKey, {
