@@ -1,7 +1,7 @@
 Ovulation Calculator API
 ============
 
-Ovulation Calculator estimates ovulation dates, fertile windows, and provides detailed cycle phase information based on menstrual cycle data.
+Ovulation Calculator estimates ovulation dates, fertile windows, and provides detailed cycle phase information based on menstrual cycle data. Automated estimate; not medical advice.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.OvulationCalculator.svg)](https://www.nuget.org/packages/APIVerve.API.OvulationCalculator)
