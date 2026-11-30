@@ -4,6 +4,7 @@ info:
   description: >-
     Ovulation Calculator estimates ovulation dates, fertile windows, and
     provides detailed cycle phase information based on menstrual cycle data.
+    Automated estimate; not medical advice.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -27,14 +28,18 @@ paths:
           schema:
             type: string
           required: true
-          description: First day of last menstrual period (YYYY-MM-DD)
+          description: >-
+            First day of last menstrual period (YYYY-MM-DD; DD.MM.YYYY and
+            MM/DD/YYYY also work)
           example: '2024-01-01'
         - name: cycle_length
           in: query
           schema:
-            type: integer
+            type: number
           required: false
-          description: Average menstrual cycle length in days
+          description: >-
+            Average menstrual cycle length in days (18-60; decimals such as 29.5
+            are rounded to the nearest whole day)
           example: 28
       responses:
         '200':
