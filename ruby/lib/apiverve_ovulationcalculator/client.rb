@@ -19,7 +19,7 @@ module APIVerve
       DEFAULT_TIMEOUT = 30
 
       # Validation rules for parameters
-      VALIDATION_RULES = { 'last_period' => { type: 'string', required: true, format: 'date' }, 'cycle_length' => { type: 'integer', required: false, min: 21, max: 35 } }
+      VALIDATION_RULES = { 'last_period' => { type: 'string', required: true, format: 'date' }, 'cycle_length' => { type: 'number', required: false, min: 18, max: 60 } }
 
       # Format validation patterns
       FORMAT_PATTERNS = {

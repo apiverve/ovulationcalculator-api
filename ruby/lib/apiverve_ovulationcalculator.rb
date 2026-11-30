@@ -4,6 +4,6 @@ require_relative "apiverve_ovulationcalculator/client"
 
 module APIVerve
   module Ovulationcalculator
-    VERSION = "1.2.6"
+    VERSION = "1.2.7"
   end
 end
