@@ -1,6 +1,6 @@
 # Ovulation Calculator API
 
-Ovulation Calculator estimates ovulation dates, fertile windows, and provides detailed cycle phase information based on menstrual cycle data.
+Ovulation Calculator estimates ovulation dates, fertile windows, and provides detailed cycle phase information based on menstrual cycle data. Automated estimate; not medical advice.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/ovulationcalculator.svg)](https://www.npmjs.com/package/@apiverve/ovulationcalculator)
 

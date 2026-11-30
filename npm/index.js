@@ -30,7 +30,7 @@ class ovulationcalculatorWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/ovulationcalculator';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"last_period":{"type":"string","required":true,"format":"date"},"cycle_length":{"type":"integer","required":false,"min":21,"max":35,"default":28}};
+        this.validationRules = {"last_period":{"type":"string","required":true,"format":"date"},"cycle_length":{"type":"number","required":false,"min":18,"max":60,"default":28}};
     }
 
     /**
